@@ -1,0 +1,47 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.jumbotron {
+    background-color: #e9ecef;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.table-responsive {
+    margin-top: 20px;
+}
+
+.btn-sm {
+    margin: 2px;
+}
+
+.qr-code {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#qr-reader {
+    width: 300px;
+    margin: 0 auto;
+}
+
+/* Back button styling */
+.back-btn {
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #d71428;
+    color: #fff;
+    transform: translateX(-2px);
+}
